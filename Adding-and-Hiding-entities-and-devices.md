@@ -26,7 +26,8 @@ You can hide these entities by following the steps below:
 
 The view should update when the page is refreshed.
 
+> [!NOTE]
 > If you don't want to hide the entity from all dashboards, you can use [Card Options](#card-options) to hide specific
 > entities and devices.
 
-![Views](./docs/Hidden.png)
+![Views](https://github.com/AalianKhan/mushroom-strategy/blob/main/docs/Hidden.png)
