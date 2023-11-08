@@ -74,3 +74,6 @@ Try clearing the cache on your browser and add a reference to mushroom-strategy.
 ```
 
 Use `/local/mushroom-strategy.js` as url if you followed the manual installation instructions.
+
+[mushroomUrl]: https://github.com/piitaya/lovelace-mushroom
+[mini-graphUrl]: https://github.com/kalkih/mini-graph-card
