@@ -1,6 +1,6 @@
 * [**Getting Started**](https://github.com/AalianKhan/mushroom-strategy/wiki/)
-  * [**Installation**](https://github.com/AalianKhan/mushroom-strategy/wiki/Getting-Started#installation)
-  * [**Basic Setup**](https://github.com/AalianKhan/mushroom-strategy/wiki/Getting-Started#basic-setup)
+  * [**Installation**](https://github.com/AalianKhan/mushroom-strategy/wiki/#installation)
+  * [**Basic Setup**](https://github.com/AalianKhan/mushroom-strategy/wiki/#basic-setup)
 * [**Adding and Hiding entities and devices**](https://github.com/AalianKhan/mushroom-strategy/wiki/Adding-and-Hiding-entities-and-devices)
 * [**Strategy Options**](https://github.com/AalianKhan/mushroom-strategy/wiki/Strategy-Options)
   * [**Areas**](https://github.com/AalianKhan/mushroom-strategy/wiki/Strategy-Options#areas)
