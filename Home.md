@@ -48,7 +48,8 @@ strategy:
 views: []
 ```
 
-You may see the following error
+> [!NOTE]
+> You may see the following error
 ```
 Error loading the dashboard strategy:
     Error: Timeout waiting for strategy
