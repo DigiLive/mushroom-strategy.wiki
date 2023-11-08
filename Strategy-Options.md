@@ -1,4 +1,4 @@
-# Options
+# All Options
 
 You can set strategy options to further customize the dashboard.
 By default, all views are enabled which include lights, fans, covers, switches, climates and cameras. All chips are also
