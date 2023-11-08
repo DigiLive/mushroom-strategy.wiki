@@ -1,4 +1,4 @@
-* [**Getting Started**](https://github.com/AalianKhan/mushroom-strategy/wiki/Getting-Started)
+* [**Getting Started**](https://github.com/AalianKhan/mushroom-strategy/wiki/)
   * [**Installation**](https://github.com/AalianKhan/mushroom-strategy/wiki/Getting-Started#installation)
   * [**Basic Setup**](https://github.com/AalianKhan/mushroom-strategy/wiki/Getting-Started#basic-setup)
 * [**Adding and Hiding entities and devices**](https://github.com/AalianKhan/mushroom-strategy/wiki/Adding-and-Hiding-entities-and-devices)
