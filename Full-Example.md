@@ -12,8 +12,8 @@ strategy:
         icon: mdi:toggle-switch
     home_view:
       hidden:
-        - Greeting
-        - AreaTitle
+        - greeting
+        - areasTitle
     chips:
       weather_entity: weather.forecast_home
       climate_count: false
