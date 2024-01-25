@@ -250,7 +250,7 @@ The following elements are supported:
 strategy:
   type: custom:mushroom-strategy
   options:
-    homeView:
+    home_view:
       hidden:
         - greeting
         - areasTitle
