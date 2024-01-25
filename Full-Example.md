@@ -10,7 +10,7 @@ strategy:
       switches:
         hidden: true
         icon: mdi:toggle-switch
-    homeView:
+    home_view:
       hidden:
         - Greeting
         - AreaTitle
