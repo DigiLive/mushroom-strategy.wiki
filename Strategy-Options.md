@@ -197,7 +197,7 @@ The following options are supported:
 | `hide_config_entities` | boolean | Set to `true` to exclude config-entities from the dashboard.*             |
 | `order`                | number  | Ordering position of the domain entities in a view.                       |
 
-## Setting options for all areas
+## Setting options for all domains
 
 Use `_` as an identifier to set the `hide_config_entities` option for all domains.  
 
