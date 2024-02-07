@@ -210,7 +210,7 @@ strategy:
     domains:
       _:
         hide_config_entities: true
-      lights:
+      light:
         title: "My cool lights"
         order: 1
       switch:
