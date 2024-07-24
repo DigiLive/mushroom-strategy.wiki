@@ -63,11 +63,10 @@ or ...
 
 To add Mushroom Strategy to a dashboard: 
 
-1. In the UI of the dashboard, click the three dots in the top right corner.
-2. Click _Edit Dashboard_.
-3. Click 3 dots again.
-4. Click `Raw configuration editor`.
-5. Add the following lines:
+1. In the UI of the dashboard, click the pencil in the top right corner.
+2. Click 3 dots again.
+3. Click `Raw configuration editor`.
+4. Add the following lines:
    ```yaml
    strategy:
      type: custom:mushroom-strategy
