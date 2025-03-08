@@ -155,6 +155,7 @@ By default, all pre-built views below are shown:
 | `light`         | object | View to control lights.                    |
 | `switch`        | object | View to control switches.                  |
 | `vacuum`        | object | View to control vacuums.                   |
+| `scene`         | object | View to activate scenes.                   |
 
 ## View Options
 
@@ -234,6 +235,7 @@ The following domains are supported and enabled by default:
 * sensor
 * switch
 * vacuum
+* scene
 * default (Miscellaneous)
 
 # Home View
