@@ -316,3 +316,7 @@ strategy:
             tap_action:
               action: toggle
 ```
+
+<!-- References -->
+
+[mushroom-chipsUrl]: https://github.com/piitaya/lovelace-mushroom/blob/main/docs/cards/chips.md
