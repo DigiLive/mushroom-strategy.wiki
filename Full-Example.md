@@ -1,4 +1,4 @@
-Here is a full example utilizing all the options provided with the strategy
+Here is a full example using all the options provided with the strategy.
 
 ```yaml
 strategy:
@@ -7,6 +7,7 @@ strategy:
     views:
       light:
         title: illumination
+        order: 1
       switches:
         hidden: true
         icon: mdi:toggle-switch
@@ -14,6 +15,12 @@ strategy:
       hidden:
         - greeting
         - areasTitle
+    domains:
+      _:
+        hide_config_entities: true
+      light:
+        title: "My cool lights"
+        order: 1
     chips:
       weather_entity: weather.forecast_home
       climate_count: false
@@ -44,6 +51,8 @@ strategy:
             tap_action:
               action: toggle
     areas:
+      _:
+        type: default
       family_room_id:
         name: Family Room
         icon: mdi:television
@@ -60,38 +69,21 @@ strategy:
         name: Kitchen
         icon: mdi:silverware-fork-knife
         icon_color: red
+        order: 1
       master_bedroom_id:
         name: Master Bedroom
         icon: mdi:bed-king
         icon_color: blue
-      abias_bedroom_id:
-        name: Abia's Bedroom
+      kids_bedroom_id:
+        name: Kids Bedroom
         icon: mdi:flower-tulip
         icon_color: green
-      aalians_bedroom_id:
-        name: Aalian's Bedroom
-        icon: mdi:rocket-launch
-        icon_color: yellow
-      rohaans_bedroom_id:
-        name: Rohaan's Bedroom
-        icon: mdi:controller
-        icon_color: red
-      hallway_id:
-        name: Hallway
-      living_room_id:
-        name: Living Room
-        icon: mdi:sofa
-      front_door_id:
-        name: Front Door
-        icon: mdi:door-closed
     card_options:
       fan.master_bedroom_fan:
         type: custom:mushroom-fan-card
       remote.harmony_hub_wk:
         hidden: true
     quick_access_cards:
-      - type: custom:mushroom-title-card
-        title: Security
       - type: custom:mushroom-cover-card
         entity: cover.garage_door
         show_buttons_control: true
@@ -112,7 +104,7 @@ strategy:
         vacuum_platform: default
     extra_views:
       - theme: Backend-selected
-        title: cool view
+        title: Cool view
         path: cool-view
         icon: mdi:emoticon-cool
         badges: []
