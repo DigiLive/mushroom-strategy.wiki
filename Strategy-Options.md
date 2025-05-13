@@ -50,7 +50,7 @@ Each configuration is identified by a domain and can have the following options:
 | showControls             | boolean | `true`            | Weather to show controls in a view, to switch all entities of the domain. |
 | title                    | string  | `domain specific` | Title of the domain in a view.                                            |
 
-> [!NOTICE]
+> [!NOTE]
 > - Domain `default` represents any domain not supported by this strategy.
 > - The `showControls` option will default to false for domain which can't be controlled.
 > - The `hide_config_entities` and `hide_diagnostic_entities` options are only available as an "All domains" option.
