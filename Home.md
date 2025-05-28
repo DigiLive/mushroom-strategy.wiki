@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> Our Documentation is Moving to GitHub Pages!  
+> Please update your bookmarks! You can find the complete and official documentation here:
+> 
+> 👉 https://digilive.github.io/mushroom-strategy/
+> 
+> This wiki will be officially closed shortly. We encourage you to start using the new site immediately to get acquainted with its features.
+
 # Installation
 
 ## Prerequisites
